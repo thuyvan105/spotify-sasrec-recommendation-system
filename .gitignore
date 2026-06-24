@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+spotify-ui/node_modules/
+spotify-ui/dist/
+spotify-ui/.env
+
+# System
+.DS_Store
+
+# Large data/model files
+data/*.csv
+data/*.pkl
+models/*.pt
+*.pt
+*.pkl
